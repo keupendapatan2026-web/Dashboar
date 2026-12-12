@@ -1,0 +1,8 @@
+{
+  "name": "Remix Remix v2 Remix Dashboard Keuangan \u0026 Klaim - RSUD dr. H. Jusuf SK",
+  "description": "Sistem Monitoring Pendapatan, Klaim BLUD, Piutang, Target Penjamin, dan Surat Tanda Setoran (STS) RSUD dr. H. Jusuf SK Provinsi Kalimantan Utara.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
